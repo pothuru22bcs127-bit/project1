@@ -3,7 +3,7 @@ from utils import retrieve
 from openai import OpenAI
 import speech_recognition as sr
 
-client = OpenAI(api_key="YOUR_API_KEY")
+client = OpenAI(api_key=AIzaSyChDILDbDHKMFstBgwIBnu3lJ9n_t_IP_k)
 
 st.title(" GAT Q&A Chatbot")
 
