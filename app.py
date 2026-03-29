@@ -58,4 +58,4 @@ Question: {query}
     st.write(result)
 
     st.write(" Context Used")
-    st.write(context)]
+    st.write(context)
